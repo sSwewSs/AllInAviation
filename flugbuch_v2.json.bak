@@ -1,0 +1,50 @@
+{
+  "piloten": [
+    {
+      "id": "P1",
+      "name": "Anna Weber",
+      "lizenz": "PPL(A)"
+    },
+    {
+      "id": "P2",
+      "name": "Lukas Richter",
+      "lizenz": "LAPL"
+    }
+  ],
+  "flugzeuge": [
+    {
+      "kennzeichen": "D-EABC",
+      "typ": "Cessna 172 Skyhawk"
+    },
+    {
+      "kennzeichen": "D-KXYZ",
+      "typ": "Robin DR400/180"
+    }
+  ],
+  "fluege": [
+    {
+      "datum": "2026-12-01T00:00:00",
+      "kennung": "D-EABC",
+      "flugzeugtyp": "Cessna 172 Skyhawk",
+      "pilot_id": "P1",
+      "passagier": "—",
+      "startzeit": "2026-12-01T09:00:00",
+      "landezeit": "2026-12-01T10:15:00",
+      "landungen": 1,
+      "startflugplatz": "EDAQ",
+      "zielflugplatz": "EDAQ"
+    },
+    {
+      "datum": "2026-12-10T00:00:00",
+      "kennung": "D-KXYZ",
+      "flugzeugtyp": "Robin DR400/180",
+      "pilot_id": "P2",
+      "passagier": "—",
+      "startzeit": "2026-12-10T09:00:00",
+      "landezeit": "2026-12-10T10:15:00",
+      "landungen": 1,
+      "startflugplatz": "EDAQ",
+      "zielflugplatz": "EDAQ"
+    }
+  ]
+}
